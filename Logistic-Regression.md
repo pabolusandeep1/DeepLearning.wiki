@@ -52,5 +52,7 @@ Learning rate, Number of epochs Batch size, Display size
 ## 6.	Conclusion
 
 If learning rate increases the accuracy increases.
+
 If the number of epochs increase that leads to the increased accuracy.
+
 If the size of the batch increases it leads to the decrease in the accuracy.
