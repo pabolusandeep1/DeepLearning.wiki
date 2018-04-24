@@ -73,19 +73,19 @@ The data set has:
 
 ### VII.	Evaluation & Discussion (Conclusion)
 
-![](  )
+![](https://github.com/pabolusandeep1/DeepLearning/blob/master/CNN/screenshots/e1.jpeg  )
 
 
-![](  )
+![]( https://github.com/pabolusandeep1/DeepLearning/blob/master/CNN/screenshots/e.JPG )
 
 
-![](  )
+![]( https://github.com/pabolusandeep1/DeepLearning/blob/master/CNN/screenshots/e2.jpeg )
 
 
-![](   )
+![]( https://github.com/pabolusandeep1/DeepLearning/blob/master/CNN/screenshots/e3.JPG  )
 
 
-![](   )
+![]( https://github.com/pabolusandeep1/DeepLearning/blob/master/CNN/screenshots/e4.png  )
 
 
 ### Sample percentage increases =   Accuracy increases  
