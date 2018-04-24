@@ -28,22 +28,25 @@ The advantages of the CNN are:
 
 1.	Loading the sentences, lables, training parameters. Linking the sentences and mapping each word with an id:
 
-
+![](https://github.com/pabolusandeep1/DeepLearning/blob/master/CNN/screenshots/11.JPG)
 
 2.	Splitting the data into training sets later shuffling the training sets into the train and the developer sets, saving the data into json file and supplying it back to the program again
  
-
+![](   )
 
 3.	Generating the graph and the objects of the convolution of the neural networks
  
+![](   )
 
 
 4.	Creating the graphs based on the training data x train and y train
  
+![](   )
 
 
 5.	Finally we predict the data into the graphs and compare them to make them easily comparable
  
+![](   )
 
 
 
@@ -51,7 +54,9 @@ The advantages of the CNN are:
 
 The data set has nearly eleven classes, as the goal is to predict the number of times the user uses his card. the dataset has many columns which are categorized into different classes. This classes are generated into the values that we are comparing at the end.
 
-The data set has:  credit card details, money transfer, consumer loan, debt collection, mortgage, student loan.
+The data set has:  
+
+credit card details, money transfer, consumer loan, debt collection, mortgage, student loan.
 
 ### VI.	Parameters:
 
