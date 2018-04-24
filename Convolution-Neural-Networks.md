@@ -32,22 +32,21 @@ The advantages of the CNN are:
 
 2.	Splitting the data into training sets later shuffling the training sets into the train and the developer sets, saving the data into json file and supplying it back to the program again
  
-![](   )
+![]( https://github.com/pabolusandeep1/DeepLearning/blob/master/CNN/screenshots/22.JPG  )
 
 3.	Generating the graph and the objects of the convolution of the neural networks
  
-![](   )
+![](  https://github.com/pabolusandeep1/DeepLearning/blob/master/CNN/screenshots/33.JPG )
 
+![]( https://github.com/pabolusandeep1/DeepLearning/blob/master/CNN/screenshots/44.JPG  )
 
 4.	Creating the graphs based on the training data x train and y train
  
-![](   )
-
+![](https://github.com/pabolusandeep1/DeepLearning/blob/master/CNN/screenshots/55.JPG)
 
 5.	Finally we predict the data into the graphs and compare them to make them easily comparable
  
-![](   )
-
+![](https://github.com/pabolusandeep1/DeepLearning/blob/master/CNN/screenshots/66.JPG )
 
 
 ### V.	Datasets
@@ -56,7 +55,12 @@ The data set has nearly eleven classes, as the goal is to predict the number of 
 
 The data set has:  
 
-credit card details, money transfer, consumer loan, debt collection, mortgage, student loan.
+* Credit card details, 
+* Money transfer, 
+* Consumer loan, 
+* Debt collection, 
+* Mortgage, 
+* Student loan.
 
 ### VI.	Parameters:
 
@@ -69,8 +73,19 @@ credit card details, money transfer, consumer loan, debt collection, mortgage, s
 
 ### VII.	Evaluation & Discussion (Conclusion)
 
+![](  )
 
 
+![](  )
+
+
+![](  )
+
+
+![](   )
+
+
+![](   )
 
 
 ### Sample percentage increases =   Accuracy increases  
